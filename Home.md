@@ -4,7 +4,7 @@ _Note: There are multiple sections of this course. This section meets on Wednesd
   
 Here is where you can find our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Syllabus).   
 
-Here are some extra [resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Resources).         
+This is an evolving list of [resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Resources).         
   
 Get extra credit with [event reviews](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Extra-Credit-Event-Reviews).  
   
