@@ -15,4 +15,4 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
 _Find details on Slack for accessing our Zoom meetings._     
   
 ## Assignments:    
-[Session 1 (8.28)] coming soon 
+coming soon 
