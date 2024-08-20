@@ -11,8 +11,7 @@ Get extra credit with [event reviews](https://github.com/entertainmenttechnology
 The browser version of [our Slack channel is here]() (though installing the app is recommended).     
   
 For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).    
-  
-_Find details on Slack for accessing our Zoom meetings._     
+      
   
 ## Assignments:    
 coming soon 
