@@ -125,7 +125,7 @@ _The topics and schedule are subject to change as needed. Assignment details and
 TOPIC   
 * Introductions   
 * Course Overview   
-* What is Computational Art and Design? 
+* What is Computational Art and Design?   
 
 **SESSION 2: W 9/4**   
 TOPIC   
@@ -163,15 +163,15 @@ TECHNIQUE
 **SESSION 5: W 9/25**   
 TOPIC   
 * Time-Based Media, Strategies for Animation  
-* Introduction to Midterm Projects     
-  
-(NO CLASS W 10/2)
+* Introduction to Midterm Projects  
 
-TECHNIQUE    
+TECHNIQUE      
 * Loading external media assets: images and fonts 
 * Working with motion: speed, direction, translation, easing, and interpolation 
 * Variable incrementation and de-incrementation 
 * System clock, millis(), one-time + repeating timers 
+
+**>>>>NO CLASS W 10/2<<<<**
 
 **SESSION 6: W 10/9**   
 TOPIC  
@@ -203,47 +203,49 @@ TECHNIQUE
         
 **SESSION 9: W 10/30**   
 TOPIC   
-* Introduction to Final Projects  
-* Control Structures for Interactivity- sequential, conditional, repetitive 
-* Interactive Models (hyperlink, phrasal templates, branching structures and CYOA, more...)
+* Iteration + Patterns
 
 TECHNIQUE 
-* Flow charting, revisited  
-* Coding State Changes Part 2 
+* While and for loops  
    
   
 **SESSION 10: W 11/6**     
 TOPIC
-* Iteration + Patterns
+* Storing Data in Arrays
    
 TECHNIQUE
-* While and for loops  
+* Working with Arrays
    
 **SESSION 11: W 11/13**   
 TOPIC   
-* Storing Data in Arrays
+* Introduction to Object Oriented Programming
+* Introduction to Final Projects 
              
 TECHNIQUE  
-* Working with Arrays
-     
+* Objects and classes  
+* Constructor and methods 
+* Arrays of objects     
 
 **SESSION 12: W 11/20**      
-TOPIC           
-* Introduction to Object Oriented Programming
+TOPIC             
+* OOP "Remix" / OOP Review Continued  
+* Working with Libraries  
+* p5 Sound Library 
       
-TECHNIQUE 
-* Objects and classes  
-* Constructor and methods   
+TECHNIQUE   
+* Constructing and deconstructing OOP classes, Continued   
+* Implementing libraries        
   
-(NO CLASS W 11/27 -- CLASSES ON FRIDAY SCHEDULE!)  
+**>>>>NO CLASS W 11/27 -- CLASSES ON FRIDAY SCHEDULE!<<<<**  
 
 **SESSION 13: W 12/4**    
-TOPIC     
-* OOP Continued- Arrays of objects   
-* Special Topic: Detecting Image Intersection and "Collision Detection" for Games.       
+TOPIC      
+* Special Topic: Detecting Image Intersection and "Collision Detection" for Games         
+* Special Topics TBD / Review
   
 TECHNIQUE      
-* Implementing OOP
+* "Simple" and OOP collision techniques
+* TBD   
           
 **SESSION 14: W 12/11**    
 TOPIC   
