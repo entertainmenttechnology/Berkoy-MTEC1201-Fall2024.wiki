@@ -1,4 +1,4 @@
-_Have an idea for this list? DM me on Slack!_  
+_Have an idea for this list? DM me on Discord!_  
 
 ### MTEC Resources 
 [MTEC Connect](https://openlab.citytech.cuny.edu/mtecconnect)        
