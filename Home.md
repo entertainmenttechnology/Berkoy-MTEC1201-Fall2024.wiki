@@ -6,9 +6,7 @@ Here is where you can find our [syllabus](https://github.com/entertainmenttechno
 
 This is an evolving list of [resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Resources).         
   
-Get extra credit with [event reviews](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Extra-Credit-Event-Reviews).  
-  
-The browser version of [our Slack channel is here]() (though installing the app is recommended).     
+Get extra credit with [event reviews](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Extra-Credit-Event-Reviews).     
   
 For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).    
       
