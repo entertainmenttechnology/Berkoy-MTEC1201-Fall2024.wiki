@@ -1,6 +1,7 @@
 # Welcome to MTEC 1201 Computer Programming for Interactive Media I!  
 
-_Note: There are multiple sections of this course. This section meets on Wednesdays with Prof Berkoy._ 
+_Note: There are multiple sections of this course._    
+_This section meets on Wednesdays with Prof Berkoy._ 
   
 Here is where you can find our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Syllabus).   
 
