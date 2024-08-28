@@ -1,6 +1,5 @@
 ## **MTEC 1201: COMPUTER PROGRAMMING FOR INTERACTIVE MEDIA I**   
   
-***DRAFT IN PROGRESS - NOT FINAL***
 
 
 Emerging Media Technology   
