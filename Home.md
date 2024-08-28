@@ -12,4 +12,4 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
       
   
 ## Assignments:    
-coming soon 
+[Session 1 (8.28)]()
