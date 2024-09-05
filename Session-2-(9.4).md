@@ -35,7 +35,6 @@ _Projects must include:_
 * A canvas height of at least 500 pixels, max 1080 pixels.  
 * At least 3 different types of primitives.  
 * Variation in stroke weight and fill color.
-* A title for the drawing.
 * //Comments at the top of your sketch (where you are coding, not the canvas output), including: 
     * Your first name and last initial 
     * The title for your drawing    
