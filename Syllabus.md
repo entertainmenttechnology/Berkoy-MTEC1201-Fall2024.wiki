@@ -137,8 +137,7 @@ TECHNIQUE
   
 **SESSION 3: W 9/11**   
 TOPIC   
-* Interactive Images and User Input
-* Starting to define our terms: interactive, reactive/responsive, participatory, dynamic, generative    
+* Interactive Images and User Input   
 
 TECHNIQUE       
 * Program flow: setup and draw, code blocks 
