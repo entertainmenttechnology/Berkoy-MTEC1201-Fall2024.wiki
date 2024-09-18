@@ -15,5 +15,5 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
 ## Assignments:    
 [Session 1 (8.28)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Session-1-(8.28))     
 [Session 2 (9.4)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Session-2-(9.4))  
-[Session 3 (9.11)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Session-3-(9.11))
+[Session 3 (9.11)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Session-3-(9.11))    
 [Session 4 (9.18)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Fall2024/wiki/Session-4-(9.18))
