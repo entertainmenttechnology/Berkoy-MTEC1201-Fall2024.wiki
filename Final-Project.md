@@ -8,12 +8,11 @@ The final project process includes submission of a project proposal and two work
 
 
 **Projects must include:**      
-*  Conditional statements.  
-*  At least two original (user-defined) functions.                  
+*  Conditional statements.                  
 *  At least one for loop.  
 *  At least one array.  
 *  At least one original class.  
-*  A function to start over from the beginning, without exiting the program.     
+*  A function or method to start over from the beginning, without exiting the program.     
 *  Attention to concept, participant experience, and visual design.      
 *  As comments at the top of your sketch: your name, title of the work, any user instructions.    
 *  At least 75% original code. **Any borrowed / modified code (any chunk greater than 4 lines) must be clearly attributed** as comments in the sketch with origin of the source code. If borrowed code is from online, include the URL source. If borrowed from a book, include the exact page number. If you received significant help on a section of code from another human, this must be attributed as well (with the person's name). **Unoriginal code without attribution will be considered plagiarism. Code written by AI, whether attributed or not, will not be accepted for this class.** You MUST completely understand any code that you have borrowed and attributed-- if code is too advanced for you to understand, do not use it in your work! Please check with your instructor if you have questions about this.            
@@ -38,7 +37,7 @@ Integrate a coding technique that we have not covered in class into your project
   
 **Due Dates:**
 * **Wednesday, 11/20 Proposal due.** 
-* **Wednesday, Work in Progress Draft 1 due.** This sketch must be runnable. You can work on any aspect of your final project, and not all requirements need to be included for the WIP. The WIP should show about a week's worth of development towards the final project (at least 3-5 hours spent outside of class). Save the completed sketch as "Final-WIP1-[FirstName + Last Initial]" (for example, "Final-WIP1_AllisonB"). Submit to our OpenProcessing class site "Final WIP1" collection.    
+* **Wednesday, 12/4 Work in Progress Draft 1 due.** This sketch must be runnable. You can work on any aspect of your final project, and not all requirements need to be included for the WIP. The WIP should show about a week's worth of development towards the final project (at least 3-5 hours spent outside of class). Save the completed sketch as "Final-WIP1-[FirstName + Last Initial]" (for example, "Final-WIP1_AllisonB"). Submit to our OpenProcessing class site "Final WIP1" collection.    
 * **Wednesday, 12/11 Work in Progress Draft 2 due.** Again, this sketch should show about a week's worth of additional development towards the final (at least 3-5 hours spent outside of class) and must be runnable. Save the completed sketch as "Final-WIP2-[FirstName + Last Initial]" (for example, "Final-WIP2-AllisonB"). Submit to our OpenProcessing class site "Final WIP2" collection. 
 * **Wednesday, 12/18 Final Projects due.** Save the completed sketch with file name "Final-[FirstName + Last Initial]" (for example, "Final-AllisonB"). Submit to our OpenProcessing class site "Final Projects" collection.     
   
