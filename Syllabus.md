@@ -237,13 +237,10 @@ TECHNIQUE
 **>>>>NO CLASS W 11/27 -- CLASSES ON FRIDAY SCHEDULE!<<<<**  
 
 **SESSION 13: W 12/4**    
-TOPIC      
-* Special Topic: Detecting Image Intersection and "Collision Detection" for Games         
+TOPIC             
+* Playtesting and Work-in-Progress Critiques for Final Projects  
 * Special Topics TBD / Review
-  
-TECHNIQUE      
-* "Simple" and OOP collision techniques
-* TBD   
+   
           
 **SESSION 14: W 12/11**    
 TOPIC   
